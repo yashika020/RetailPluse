@@ -1,0 +1,9 @@
+product,current_stock,reorder_point,max_stock,unit_cost
+Rice,832,129,1804,243.45
+Dal,152,94,1689,278.65
+Flour,217,67,1766,34.62
+Sugar,464,148,978,88.65
+Oil,770,196,663,232.65
+Soap,235,117,823,173.15
+Shampoo,513,132,1050,172.29
+Biscuit,176,99,1330,58.2
